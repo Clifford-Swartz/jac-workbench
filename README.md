@@ -140,4 +140,4 @@ Whisper · llama.cpp · Model Context Protocol · WebSockets · Rust · Swift
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0 (MIT + No Claude)](LICENSE) for Clifford Swartz's code; prior third-party contributions remain MIT.
